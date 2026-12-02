@@ -1,6 +1,3 @@
-# QA-Manual-Portfolio
-Manual QA Portfolio: test cases, bug reports and regression suite
-
 # Manual QA Portfolio – Jimmy
 
 Hands-on manual testing practice on SauceDemo (public demo site).
